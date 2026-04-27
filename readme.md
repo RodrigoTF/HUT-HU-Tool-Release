@@ -1,6 +1,9 @@
-# 🏥 HUT - Hospital Unified Tool
+# 🏥 HUT - HU Tool
 
 > **A central definitiva de suporte e diagnóstico remoto para operações de TI em ambientes de missão crítica.**
+> 
+> <img width="371" height="491" alt="image" src="https://github.com/user-attachments/assets/6ef6ada6-a4ff-4926-a660-e91eb67c0581" />
+
 
 O **HUT** é uma plataforma desenvolvida para otimizar o tempo de resposta das equipes de Nível 1 e Nível 2 (N1/N2). Ele unifica o monitoramento de rede, acesso remoto silencioso e execução de scripts de manutenção em uma interface única e fluida. O grande diferencial é a atuação **"Zero-Touch"**: o técnico consegue diagnosticar hardware, liberar disco e até acessar a tela do usuário final sem interromper a sessão ativa.
 
